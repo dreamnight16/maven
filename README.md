@@ -1,8 +1,8 @@
 # Maven
 
-A TypeScript monorepo providing `maven-core`, a framework-agnostic AI companion
-toolkit: provider routing, streaming helpers, web search, a generic data store,
-and a session state machine.
+A TypeScript monorepo providing `maven-core`, a framework-agnostic conversation
+and data toolkit: streaming helpers, web search, a generic data store, a session
+state machine, and optional model-provider routing.
 
 ## Install
 
@@ -14,6 +14,9 @@ pnpm install
 
 The publishable package lives in `packages/core` (`maven-core`). Its subpath
 exports are `client`, `streaming`, `web-search`, `data-store`, and `session`.
+The storage, streaming, protocol, session, and utility exports have no model SDK
+or provider credential requirement. AI provider routing is opt-in and returns
+`null` when no provider key is configured.
 
 ## Build
 

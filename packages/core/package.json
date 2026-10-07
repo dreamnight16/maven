@@ -50,13 +50,5 @@
     "tsup": "^8.5.1",
     "typescript": "^5.5.2",
     "vitest": "^1.6.1"
-  },
-  "peerDependencies": {
-    "@anthropic-ai/sdk": "^0.32.0"
-  },
-  "peerDependenciesMeta": {
-    "@anthropic-ai/sdk": {
-      "optional": true
-    }
   }
 }
