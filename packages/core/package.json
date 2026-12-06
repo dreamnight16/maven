@@ -1,6 +1,8 @@
 {
   "name": "maven-core",
   "version": "0.1.1",
+  "private": true,
+  "description": "Internal experimental toolkit; not a supported public package.",
   "license": "MIT",
   "type": "module",
   "exports": {
