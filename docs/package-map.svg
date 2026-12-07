@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" role="img" aria-labelledby="title desc">
+<title id="title">maven-core package map</title>
+<desc id="desc">A private TypeScript workspace with one barrel and six subpath exports, shared tooling, and no downstream consumer.</desc>
+<rect width="1240" height="760" fill="#F6EEDB"/>
+<rect x="56" y="46" width="8" height="8" fill="#C4B2FF"/>
+<text x="76" y="55" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#12101F">MAVEN / PACKAGE MAP</text>
+<text x="1184" y="55" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#6B6577">PRIVATE / NO RELEASE PATH</text>
+<text x="56" y="125" font-family="Arial Black, Arial, sans-serif" font-size="46" font-weight="900" fill="#12101F" letter-spacing="-1.2">Six subpaths, no support promise.</text>
+<text x="56" y="158" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#4B4558">maven-core is an experimental workspace package. This map shows the real module surface, not a stable API contract.</text>
+<line x1="56" y1="182" x2="1184" y2="182" stroke="#12101F" stroke-opacity=".22"/>
+
+<rect x="56" y="206" width="240" height="54" fill="#4238FF"/>
+<text x="176" y="230" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#F6EEDB">maven-core</text>
+<text x="176" y="247" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#D8D4FF">packages/core · private: true</text>
+
+<g font-family="Consolas, monospace" font-size="10">
+  <rect x="56" y="296" width="180" height="64" fill="#FFF8E7" stroke="#12101F" stroke-opacity=".3"/>
+  <text x="68" y="318" fill="#4238FF">.</text>
+  <text x="68" y="336" fill="#12101F">client · streaming</text>
+  <text x="68" y="350" fill="#6B6577">utils · barrel</text>
+  <rect x="252" y="296" width="180" height="64" fill="#FFF8E7" stroke="#12101F" stroke-opacity=".3"/>
+  <text x="264" y="318" fill="#4238FF">/client</text>
+  <text x="264" y="336" fill="#12101F">pickProvider</text>
+  <text x="264" y="350" fill="#6B6577">env → DeepSeek URL</text>
+  <rect x="448" y="296" width="180" height="64" fill="#FFF8E7" stroke="#12101F" stroke-opacity=".3"/>
+  <text x="460" y="318" fill="#4238FF">/streaming</text>
+  <text x="460" y="336" fill="#12101F">sources line · [DONE]</text>
+  <text x="460" y="350" fill="#6B6577">malformed → null</text>
+  <rect x="644" y="296" width="180" height="64" fill="#FFF8E7" stroke="#12101F" stroke-opacity=".3"/>
+  <text x="656" y="318" fill="#4238FF">/web-search</text>
+  <text x="656" y="336" fill="#12101F">searchWeb</text>
+  <text x="656" y="350" fill="#6B6577">DDG HTML / Brave key</text>
+  <rect x="840" y="296" width="180" height="64" fill="#FFF8E7" stroke="#12101F" stroke-opacity=".3"/>
+  <text x="852" y="318" fill="#4238FF">/data-store</text>
+  <text x="852" y="336" fill="#12101F">createDataStore&lt;T&gt;</text>
+  <text x="852" y="350" fill="#6B6577">fetch, dedupe load</text>
+  <rect x="1036" y="296" width="148" height="64" fill="#FFF8E7" stroke="#12101F" stroke-opacity=".3"/>
+  <text x="1048" y="318" fill="#4238FF">/session</text>
+  <text x="1048" y="336" fill="#12101F">collect → ready</text>
+  <text x="1048" y="350" fill="#6B6577">threshold</text>
+</g>
+<path d="M176 260 V282 H146 V296" stroke="#12101F" fill="none"/>
+<path d="M176 260 V282 H342 V296" stroke="#12101F" fill="none"/>
+<path d="M176 260 V282 H538 V296" stroke="#12101F" fill="none"/>
+<path d="M176 260 V282 H734 V296" stroke="#12101F" fill="none"/>
+<path d="M176 260 V282 H930 V296" stroke="#12101F" fill="none"/>
+<path d="M176 260 V282 H1110 V296" stroke="#12101F" fill="none"/>
+
+<rect x="56" y="390" width="500" height="170" fill="#12101F"/>
+<text x="78" y="418" font-family="Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#E4FF4F">TOOLING / WORKSPACE</text>
+<text x="78" y="448" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#F6EEDB">pnpm workspace + turbo task graph</text>
+<text x="78" y="474" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#C9C1D6">tooling/eslint and tooling/tsconfig are shared presets.</text>
+<text x="78" y="496" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#C9C1D6">Node 18+ · pnpm 11.3.0 · CI Node 22</text>
+<text x="78" y="524" font-family="Consolas, monospace" font-size="10" fill="#9690AA">pnpm build · test · typecheck · lint</text>
+<text x="78" y="542" font-family="Consolas, monospace" font-size="10" fill="#9690AA">tsup → ESM + .d.ts</text>
+
+<rect x="580" y="390" width="604" height="170" fill="#FFF8E7" stroke="#12101F" stroke-opacity=".24"/>
+<text x="602" y="418" font-family="Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#FF5B7C">STATUS / WHAT IS DELIBERATELY ABSENT</text>
+<text x="602" y="448" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#12101F">No git tags, no changesets, no publish scripts.</text>
+<text x="602" y="472" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#12101F">Audit 2026-12-06: no repository under F:\dev imports it.</text>
+<text x="602" y="496" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#12101F">The npm artifact 0.1.1 is kept for reference only.</text>
+<text x="602" y="520" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#6B6577">APIs may change without notice and are not a compatibility contract.</text>
+<text x="602" y="542" font-family="Consolas, monospace" font-size="10" fill="#6B6577">packages/core/package.json · README.md</text>
+
+<rect x="56" y="592" width="1128" height="96" fill="#FFF8E7" stroke="#12101F" stroke-opacity=".24"/>
+<text x="78" y="618" font-family="Consolas, monospace" font-size="10" letter-spacing="1.6" fill="#1B9D7B">TESTS / LOCAL COVERAGE</text>
+<text x="78" y="646" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#12101F">Seven vitest files cover client routing, SSE parsing, search shape, data-store loading, session stages, escaping, and class-name merge.</text>
+<text x="78" y="670" font-family="Consolas, monospace" font-size="10" fill="#6B6577">These tests protect the current source. They do not turn the package into a supported release.</text>
+
+<line x1="56" y1="724" x2="1184" y2="724" stroke="#12101F" stroke-opacity=".22"/>
+<text x="56" y="744" font-family="Consolas, monospace" font-size="10" fill="#6B6577">Source: packages/core/src/*.ts, package.json, README.md; audit recorded in README on 2026-12-06.</text>
+<text x="1184" y="744" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#6B6577">DNDL 2.0 diagram</text>
+</svg>

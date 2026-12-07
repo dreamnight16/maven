@@ -21,6 +21,13 @@ artifact is kept for reference, not as a support commitment.
   cannot be published accidentally.
 - No compatibility, security-response, or maintenance commitments are made.
 
+## Package map
+
+<img src="docs/package-map.svg" width="100%" alt="maven-core package map: one barrel and six subpath exports, shared workspace tooling, and a status panel listing no tags, no changesets, and no downstream consumers">
+
+The six subpath exports and the absent release path, drawn from the current
+source and `packages/core/package.json`.
+
 ## Layout
 
 - `packages/core` — `maven-core`: `client`, `streaming`, `web-search`,
