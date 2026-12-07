@@ -8,13 +8,9 @@
     "dev": "turbo dev",
     "typecheck": "turbo typecheck",
     "lint": "turbo lint",
-    "test": "turbo test",
-    "changeset": "changeset",
-    "version": "changeset version",
-    "release": "turbo build && changeset publish"
+    "test": "turbo test"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.31.1",
     "turbo": "^2.10.7",
     "typescript": "^5.5.2"
   }

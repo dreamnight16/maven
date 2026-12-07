@@ -16,10 +16,9 @@ Treat the package as unstable and unmaintained: APIs may change without notice,
 and the package may stop working with newer Node versions. The published npm
 artifact is kept for reference, not as a support commitment.
 
-- No git tags and no `.changeset` configuration exist, so the root
-  `changeset`, `version`, and `release` scripts are not a working release path.
-- `packages/core` is marked `private` so a new version cannot be published
-  accidentally.
+- There is no release path: no git tags, no `.changeset` configuration, and
+  no publish scripts. `packages/core` is marked `private` so a new version
+  cannot be published accidentally.
 - No compatibility, security-response, or maintenance commitments are made.
 
 ## Layout
